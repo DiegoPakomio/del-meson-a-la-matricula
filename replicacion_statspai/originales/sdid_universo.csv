@@ -1,0 +1,151 @@
+"eslabon","carrera","att","pre"
+"demanda","Química y Farmacia",5.52059729424177,0.818462620385144
+"demanda","Administración Pública",-0.231989208161139,2.92182203991828
+"demanda","Administración Turística y Hotelera",-1.1472457088782,1.11695949253145
+"demanda","Agronomía",-0.338863079576491,0.66547324065137
+"demanda","Antropología",-2.89213681455765,1.68544962761769
+"demanda","Arquitectura",-0.0507306667149843,0.624589306574354
+"demanda","Artes y Licenciatura en Artes",1.71301306604484,1.49634343824964
+"demanda","Biología",1.16914888569053,0.62887670454943
+"demanda","Biología Marina y Ecología Marina",0.58138241337352,0.561301644799984
+"demanda","Ciencias Políticas",1.0722661384248,2.12066348457327
+"demanda","Contador Auditor",3.25617469500143,0.284491473319091
+"demanda","Derecho",-1.49242330259839,0.764936432341641
+"demanda","Diseño",-0.621196290172095,0.655882087024667
+"demanda","Diseño Gráfico",-0.560980713812897,1.68038866824702
+"demanda","Diseño Industrial",-0.156158961757678,0.840676320541603
+"demanda","Enfermería",-5.26983878877911,2.39754700967931
+"demanda","Fonoaudiología",-3.74656635682571,1.96828666636096
+"demanda","Geografía",1.53770635462903,1.72807510317406
+"demanda","Geología",-2.87031931067713,1.60223166637445
+"demanda","Ingeniería Civil Ambiental",-0.622157459960446,0.880120333589812
+"demanda","Ingeniería Civil Eléctrica",3.92237479253152,0.486264636985583
+"demanda","Ingeniería Civil Electrónica",0.0766470265372806,0.730300148238663
+"demanda","Ingeniería Civil en Computación e Informática",3.27061252778366,0.487930032682138
+"demanda","Ingeniería Civil Industrial",1.13562655052255,0.530163348283555
+"demanda","Ingeniería Civil Mecánica",1.74760247394174,0.946220114214283
+"demanda","Ingeniería Civil Metalúrgica",1.51161704004423,0.596325329751099
+"demanda","Ingeniería Comercial",-0.0173787450284011,0.546859848160471
+"demanda","Ingeniería en Alimentos",-1.10752020071529,0.612619123528271
+"demanda","Ingeniería en Biotecnología y Bioingeniería",0.0136526001955333,0.400010315350651
+"demanda","Ingeniería en Computación e Informática",0.0110425590033014,1.03414777780143
+"demanda","Ingeniería en Construcción",-1.38635220844797,0.574343933510488
+"demanda","Ingeniería en Control de Gestión",10.363186688417,3.69773342479788
+"demanda","Ingeniería en Electricidad",-0.795548722990808,0.695477121562004
+"demanda","Ingeniería en Geomensura y Cartografía",3.24042862625629,0.615161071077091
+"demanda","Ingeniería en Matemática y Estadística",-2.76598845612319,1.75515906292241
+"demanda","Ingeniería en Medio Ambiente",-2.76033499861748,1.90065362231353
+"demanda","Ingeniería Mecánica",2.92797043671308,0.692493736538189
+"demanda","Kinesiología",-1.25306487620217,2.87729528208692
+"demanda","Medicina",-3.84556349579475,0.76222996254788
+"demanda","Medicina Veterinaria",2.301508607453,0.985797893733723
+"demanda","Nutrición y Dietética",0.985033418944517,0.622213729263607
+"demanda","Obstetricia y Puericultura",5.25832916131963,2.58564482409479
+"demanda","Odontología",-3.21658243086522,3.10639963927147
+"demanda","Periodismo",-0.303030233825316,1.07159456590534
+"demanda","Psicología",-1.25198303482459,0.448591981071311
+"demanda","Sociología",-1.26684275430355,0.516971065866225
+"demanda","Tecnología Médica",1.50828247490978,0.449026882714227
+"demanda","Terapia Ocupacional",-0.17509533488462,1.04966032812663
+"demanda","Trabajo Social",-1.31467076416018,0.376876151893287
+"demanda","Traducción e Interpretación",0.436662648356631,0.690700121424618
+"programas","Química y Farmacia",0.2743603807833,0.0441682937246161
+"programas","Administración Pública",0.272379129542673,0.124393684692269
+"programas","Administración Turística y Hotelera",0.0607560921327497,0.0279488691759716
+"programas","Agronomía",-0.0105652071598175,0.0789753205509488
+"programas","Antropología",0.0197906526779807,0.0589753971588804
+"programas","Arquitectura",-0.0297550795990171,0.0232688520780999
+"programas","Artes y Licenciatura en Artes",-0.0423590468694028,0.476704754246868
+"programas","Biología",0.295587680175954,0.251020648303841
+"programas","Biología Marina y Ecología Marina",-0.0264683774966457,0.0647525751384924
+"programas","Ciencias Políticas",-0.0847586010160082,0.0805127186709203
+"programas","Contador Auditor",-0.12992222526191,0.027333275796451
+"programas","Derecho",-0.0462851538049449,0.0172046232612166
+"programas","Diseño",0.0151960037823213,0.0841727231928132
+"programas","Diseño Gráfico",0.042455946986744,0.0232772474111917
+"programas","Diseño Industrial",-0.0351819869050067,0.049030240147993
+"programas","Enfermería",-0.0818003083190739,0.0189884450222458
+"programas","Fonoaudiología",-0.129933186334521,0.0413839654765911
+"programas","Geografía",-0.0256922317812265,0.048184619480489
+"programas","Geología",-0.171887503120033,0.215495125699016
+"programas","Ingeniería Civil Ambiental",0.0833145485595285,0.010545147879973
+"programas","Ingeniería Civil Eléctrica",0.0889517404478943,0.0738483856396741
+"programas","Ingeniería Civil Electrónica",0.0904194177926989,0.0759349001488908
+"programas","Ingeniería Civil en Computación e Informática",0.0134256896731451,0.0943717938760987
+"programas","Ingeniería Civil Industrial",-0.0227674470128099,0.0403895097407665
+"programas","Ingeniería Civil Mecánica",0.0410364069942943,0.0631141551984163
+"programas","Ingeniería Civil Metalúrgica",-0.172917622427756,0.0834767747713925
+"programas","Ingeniería Comercial",-0.155119226583331,0.0452773654300066
+"programas","Ingeniería en Alimentos",-0.104505609954811,0.0826278152084148
+"programas","Ingeniería en Biotecnología y Bioingeniería",0.0808871487188247,0.0332217635692616
+"programas","Ingeniería en Computación e Informática",-0.112656508100535,0.0284938909600462
+"programas","Ingeniería en Construcción",0.0137610715084475,0.0276972901753465
+"programas","Ingeniería en Control de Gestión",0.0218179226796267,0.177793843344628
+"programas","Ingeniería en Electricidad",0.0139332757596455,0.091319928844552
+"programas","Ingeniería en Geomensura y Cartografía",0.00348043808621656,0.281870722487733
+"programas","Ingeniería en Matemática y Estadística",-0.0663381215400278,0.0505026468770384
+"programas","Ingeniería en Medio Ambiente",-0.00868726740025627,0.116031827304319
+"programas","Ingeniería Mecánica",-0.0753147270722359,0.0373546274970666
+"programas","Kinesiología",-0.0426635468584065,0.015332986078698
+"programas","Medicina",-0.0187145009462266,0.0319865473355215
+"programas","Medicina Veterinaria",0.0341395173641454,0.0173060980968068
+"programas","Nutrición y Dietética",-0.0116964059731717,0.034698783327463
+"programas","Obstetricia y Puericultura",0.0842455970477455,0.127668422511478
+"programas","Odontología",-0.153630632278853,0.0406490497573198
+"programas","Periodismo",-0.0772034584835763,0.03571304390876
+"programas","Psicología",-0.0653406483625907,0.0154264284367614
+"programas","Sociología",-0.0142455800215897,0.0304282627990843
+"programas","Tecnología Médica",-0.0175914516443152,0.0267768664750492
+"programas","Terapia Ocupacional",0.17215798729866,0.0815930206961902
+"programas","Trabajo Social",-0.0733679371456182,0.084131241244465
+"programas","Traducción e Interpretación",-0.0824690325082442,0.0746252176030951
+"matricula","Química y Farmacia",0.295966129433547,0.0200474024208648
+"matricula","Administración Pública",0.308095618477977,0.312440585780308
+"matricula","Administración Turística y Hotelera",0.102560723369927,0.0550299400775783
+"matricula","Agronomía",-0.0521375625200035,0.0246097325133406
+"matricula","Antropología",0.0357585992098607,0.0634297907810102
+"matricula","Arquitectura",-0.0315259848473801,0.0315765351878648
+"matricula","Artes y Licenciatura en Artes",0.00648445856059299,0.540205868859705
+"matricula","Biología",0.165384477120883,0.101516957587493
+"matricula","Biología Marina y Ecología Marina",-0.048116133350839,0.0872372866805135
+"matricula","Ciencias Políticas",-0.169538612836922,0.0687371708556015
+"matricula","Contador Auditor",0.0227485825186944,0.022443907147054
+"matricula","Derecho",0.015192218426102,0.0351005839311961
+"matricula","Diseño",0.0214146979667804,0.0453229717498574
+"matricula","Diseño Gráfico",0.139172058739385,0.063194106011691
+"matricula","Diseño Industrial",-0.088080884884339,0.046722677911802
+"matricula","Enfermería",-0.0492363165223182,0.0445966214972131
+"matricula","Fonoaudiología",-0.14744698864911,0.0783077852660877
+"matricula","Geografía",-0.0851483544384317,0.042195867235616
+"matricula","Geología",-0.158752575193842,0.300080882577927
+"matricula","Ingeniería Civil Ambiental",-0.0185198114872532,0.0581220092065304
+"matricula","Ingeniería Civil Eléctrica",0.101993492538268,0.0406111708881205
+"matricula","Ingeniería Civil Electrónica",0.0536179815119678,0.029199556974156
+"matricula","Ingeniería Civil en Computación e Informática",0.0461497004492079,0.0230047636430402
+"matricula","Ingeniería Civil Industrial",0.0319749937432507,0.017282552640618
+"matricula","Ingeniería Civil Mecánica",0.065573067142864,0.0279345545814799
+"matricula","Ingeniería Civil Metalúrgica",0.0078876163219076,0.130370705165785
+"matricula","Ingeniería Comercial",-0.117609064744599,0.0205310911116949
+"matricula","Ingeniería en Alimentos",-0.330801610649854,0.122867960470672
+"matricula","Ingeniería en Biotecnología y Bioingeniería",0.124392020466496,0.0373950428762034
+"matricula","Ingeniería en Computación e Informática",0.0256881534146951,0.0401879671372335
+"matricula","Ingeniería en Construcción",-0.128954474335482,0.0435305382369875
+"matricula","Ingeniería en Control de Gestión",0.116551338054003,0.22538815327974
+"matricula","Ingeniería en Electricidad",-0.0969816341493984,0.052067446284447
+"matricula","Ingeniería en Geomensura y Cartografía",-0.0409406426746828,0.117851570922254
+"matricula","Ingeniería en Matemática y Estadística",0.20133462222745,0.139201419571232
+"matricula","Ingeniería en Medio Ambiente",-0.0398831252384433,0.0653624172822024
+"matricula","Ingeniería Mecánica",-0.025953624018125,0.0445217227786694
+"matricula","Kinesiología",-0.0505937582685925,0.0796775054951122
+"matricula","Medicina",0.0486860758102174,0.0254100443357671
+"matricula","Medicina Veterinaria",0.0736789481909781,0.0861456233877319
+"matricula","Nutrición y Dietética",-0.151778440616319,0.0269378082715547
+"matricula","Obstetricia y Puericultura",0.106383037103704,0.117955459806575
+"matricula","Odontología",-0.0754361174966126,0.0321532885652659
+"matricula","Periodismo",-0.0760252873019662,0.0610084586108931
+"matricula","Psicología",-0.0346892944727721,0.03012973306292
+"matricula","Sociología",-0.0542147981297102,0.0251714732370157
+"matricula","Tecnología Médica",0.0399756697787976,0.0284230524425957
+"matricula","Terapia Ocupacional",0.0242272563967254,0.194484337894139
+"matricula","Trabajo Social",-0.053084923182928,0.166660908093144
+"matricula","Traducción e Interpretación",-0.154002580307806,0.0539082486742563

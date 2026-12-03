@@ -1,0 +1,51 @@
+# Archivos de R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+# renv
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+
+# Datos crudos: NO subir a git (algunos traen datos personales; pesados y con restricciones de uso)
+data/raw/**
+!data/raw/**/.gitkeep
+
+# Datos procesados intermedios (se regeneran con los scripts)
+data/processed/*.rds
+
+# Figuras, tablas y PDF SÍ se versionan desde el 2026-10-13 (pedido de Diego: leer todo desde
+# GitHub en el iPad). Se regeneran con los scripts y con pandoc; al regenerarlos, commitearlos.
+
+# LaTeX (artefactos de compilación; se regeneran de los .md)
+papers/*.aux
+papers/*.log
+papers/*.bbl
+papers/*.blg
+papers/*.out
+papers/*.fls
+papers/*.fdb_latexmk
+papers/*.toc
+papers/*.synctex.gz
+papers/manuscrito_cuerpo.tex
+papers/manuscrito.tex
+papers/overleaf/
+papers/*.zip
+# ^ .tex generados por pandoc (los .md son la fuente). papers/manuscrito.tex es el
+#   export para Overleaf (figuras reescritas a figuras/); se regenera, no se versiona.
+papers/*_extracted.txt
+# ^ texto extraído de PDFs para trabajo/revisión (temporal, encoding sucio)
+
+# Sistema
+.DS_Store
+Thumbs.db
+.Rproj.user
+.httr-oauth
+.quarto
+*.exe
+scoped_dir*/

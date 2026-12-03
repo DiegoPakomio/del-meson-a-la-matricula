@@ -1,0 +1,22 @@
+\begin{table}[t]\centering
+\caption{Robustez: SDID sobre el margen intensivo (programas de QF preexistentes)}
+\label{tab:sdid_incumbentes}
+\begin{tabular}{llccccc}
+\toprule
+Serie & Ventana & ATT & \% & pre-RMSPE & $p(|ATT|)$ & $p(\text{ratio})$ \\
+\midrule
+Total (principal) & 2014-2019 & +0.239 & $+27\%$ & 0.039 & 0.111 & 0.056 \\
+Total (principal) & 2016-2019 & +0.298 & $+35\%$ & 0.039 & 0.167 & 0.056 \\
+Incumbentes (intensivo) & 2014-2019 & +0.149 & $+16\%$ & 0.039 & 0.333 & 0.111 \\
+Incumbentes (intensivo) & 2016-2019 & +0.164 & $+18\%$ & 0.037 & 0.444 & 0.111 \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Notas: la serie ``incumbentes'' excluye toda la matr\'icula de programas de QF
+abiertos en 2014 o despu\'es (margen extensivo). Mismo pool congelado de 18, mismo
+estimador y misma ventana que el resultado principal. $p(|ATT|)$ es el placebo in-space
+de dos colas; $p(\text{ratio})$ es el ratio RMSPE post/pre (Abadie). El piso de resoluci\'on
+del placebo es $1/18 \approx 0.056$. El efecto se mantiene positivo ($+16\%$/$+18\%$) con
+pre-ajuste impecable; la inferencia de magnitud se ablanda al remover el margen extensivo.
+\end{tablenotes}
+\end{table}

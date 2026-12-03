@@ -1,0 +1,15 @@
+{
+ "n_original": 234,
+ "n_panel": 234,
+ "df_resid_original": 192,
+ "r2_within_original_plm": 0.379717821200713,
+ "r2_panel": 0.37971782120071385,
+ "r2_lsdv_original": 0.932097605593713,
+ "r2_feols": 0.9320976055937134,
+ "r2_within_feols": 0.05376058037796305,
+ "factor_plm_HC1": 1.1142857142857143,
+ "factor_fixest_CRV1": 1.180410920349001,
+ "k_plm": 24,
+ "k_fixest": 25,
+ "G": 18
+}

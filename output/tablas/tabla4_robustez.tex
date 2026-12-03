@@ -1,0 +1,21 @@
+\begin{table}[t]\centering
+\caption{Robustez del ATT sobre la matr\'icula de QF}
+\label{tab:robustez}
+\begin{tabular}{lcc}
+\toprule
+Chequeo & 2014--2019 & 2016--2019 \\
+\midrule
+SDID (principal) & 0.239 ($+27\%$) & 0.298 ($+35\%$) \\
+DiD (pesos tiempo uniformes) & 0.208 ($+23\%$) & 0.282 ($+33\%$) \\
+SC cl\'asico (artefacto) & -0.426 ($-35\%$) & -0.420 ($-34\%$) \\
+Leave-one-out (rango ATT) & [0.218, 0.265] & --- \\
+Placebo in-time (falso 2011) & -0.061 & --- \\
+Hagemann pooled ($\theta_{QF}$; rango) & 0.644; 2/18 & --- \\
+\bottomrule
+\end{tabular}
+\begin{tablenotes}\footnotesize
+\item Notas: el SC cl\'asico negativo es un artefacto del casco convexo (QF es la carrera m\'as peque\~na),
+no un efecto real. El leave-one-donor-out mantiene el ATT lejos de cero. El placebo in-time con fecha
+falsa (2011) es $\approx 0$. El test de Hagemann (2025) no rechaza la ausencia de efecto.
+\end{tablenotes}
+\end{table}
